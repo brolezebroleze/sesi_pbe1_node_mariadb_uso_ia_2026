@@ -10,7 +10,6 @@ API que cataloga como empresas, escolas e pessoas utilizam Inteligência Artific
 - [RF004] Resumo: contagem total por nível de risco (baixo, médio e alto)
 
 ## Diagrama de Classes
-![Diagrama de Classes](./docs/diagrama_classes.png)
 
 ## MER DER
 ![MER DER](./docs/der_uso_ia.png)
